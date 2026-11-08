@@ -17,78 +17,77 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Página de links @dane.mkt (estilo ref. "Milena Santana" no Canva): nome gigante condensado (sem foto, pedido da Danielle),
-   lista de botões com ícone. Identidade Dane: creme #F3E2AC, rosa pó #EAA1B4, rosa da marca escurecido p/ contraste. */
+/* Página de links @dane.mkt — estilo Pinterest "pastas", versão ROSA aprovada 07/11/2026 (ref. pin 690035974203757793, 07/11/2026): ela em pé na parede clara,
+   pastas rosa em volta (cada pasta = um link) e a notificação "Nova mensagem" = botão de orçamento no WhatsApp.
+   Identidade Dane: creme, rosa pó #EAA1B4, rosa da marca escurecido #C9566F, tinta #2A2622. SEM FOTO (pedido dela 07/11): só a parede taupe gerada, nome e pastas. */
 :root{
-  --fundo:#F6EFE6;
-  --cartao:#FFF9F1;
-  --borda:#E9D9C9;
-  --nome:#C9566F;      /* rosa da marca escurecido (o neon #FF2D78 cansa a vista) */
-  --ink:#2A2622;
-  --suave:#6B5E57;
-  --rosa-po:#EAA1B4;
+  --fundo:#F6EFE6; --ink:#2A2622; --suave:#6B5E57; --nome:#C9566F;
+  --pasta:#9E1F3A; --pasta-aba:#7E1730; --pasta-luz:#C24A63;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--fundo);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.pagina{max-width:480px;margin:0 auto;padding:0 18px 48px}
-.topo{display:flex;justify-content:space-between;padding:22px 4px 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--suave)}
-.topo a{color:var(--suave);text-decoration:none;letter-spacing:.06em;text-transform:none;font-size:13px}
-.hero{position:relative;height:340px;overflow:hidden}
-.nome{position:absolute;inset:18px 0 auto 0;font-family:'Anton',Impact,sans-serif;color:var(--nome);text-transform:uppercase;
-  font-size:178px;line-height:.86;letter-spacing:-.01em;text-align:center;user-select:none}
-.frase{text-align:center;font-size:13px;letter-spacing:.06em;color:var(--suave);margin:20px 0 22px}
-.links{display:flex;flex-direction:column;gap:14px}
-.links a{display:grid;grid-template-columns:56px 1fr 56px;align-items:center;min-height:86px;padding:12px 8px;
-  background:var(--cartao);border:1px solid var(--borda);border-radius:16px;text-decoration:none;color:var(--ink);
-  box-shadow:0 2px 0 rgba(42,38,34,.04);transition:transform .15s ease, box-shadow .15s ease}
-.links a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(42,38,34,.08)}
-.links svg{width:24px;height:24px;justify-self:center;stroke:var(--nome);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.links b{display:block;text-align:center;font-size:16px;font-weight:600}
-.links span{display:block;text-align:center;font-size:12.5px;color:var(--suave);margin-top:4px}
-.links a.destaque{background:var(--ink);border-color:var(--ink);color:#F3E2AC}
-.links a.destaque span{color:#E9D9C9}
-.links a.destaque svg{stroke:var(--rosa-po)}
-.rodape{text-align:center;font-size:11.5px;color:var(--suave);margin-top:34px;letter-spacing:.04em}
-@media (max-width:400px){.nome{font-size:150px}.hero{height:290px}}
+body{background:#F1CDD7;color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.pagina{max-width:480px;margin:0 auto}
+.cena{position:relative;aspect-ratio:9/16;background:#e9e3dc url('imgs/parede-rosa.jpg') center/cover no-repeat;overflow:hidden}
+.cena::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,240,244,.12),rgba(120,30,60,.06) 85%);pointer-events:none}
+.topo{position:absolute;z-index:2;top:9%;left:0;right:0;text-align:center}
+.topo h1{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(46px,14vw,64px);letter-spacing:.01em;color:#5A1224;line-height:1;text-transform:uppercase}
+.topo p{margin-top:6px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#6E1B2E;font-weight:600}
+/* pastas */
+.pasta{position:absolute;z-index:2;width:25%;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);
+  transition:transform .18s ease}
+.pasta:hover,.pasta:focus-visible{transform:translateY(-3px)}
+.pasta:focus-visible{outline:2px solid var(--nome);outline-offset:4px;border-radius:10px}
+.pasta svg{width:78%;height:auto;filter:drop-shadow(0 6px 10px rgba(42,38,34,.18))}
+.pasta span{margin-top:6px;font-size:13px;font-weight:600;line-height:1.2;text-align:center;color:#4A0F1E;text-shadow:none}
+.p1{left:7%;top:27%}.p2{left:37%;top:25%}.p3{right:7%;top:28%}
+.p4{left:9%;top:47%}.p5{left:38.5%;top:49%}.p6{right:8%;top:46%}
+/* notificação = botão de orçamento */
+.notif{position:absolute;z-index:3;left:6%;right:6%;bottom:4%;display:flex;gap:12px;align-items:center;padding:13px 14px;
+  background:rgba(255,252,248,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:20px;
+  box-shadow:0 10px 30px rgba(42,38,34,.22);text-decoration:none;color:var(--ink);animation:chega .7s .4s both cubic-bezier(.2,.9,.3,1.2)}
+.notif .app{flex:0 0 40px;height:40px;border-radius:10px;background:#25D366;display:grid;place-items:center}
+.notif .app svg{width:24px;height:24px;fill:#fff}
+.notif small{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.notif b{display:block;font-size:15px;margin-top:2px}
+.notif em{display:block;font-style:normal;font-size:14px;color:#4a403b;margin-top:1px}
+.notif div{flex:1}
+@keyframes chega{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.notif{animation:none}.pasta{transition:none}}
+.lema{position:absolute;z-index:2;left:8%;right:8%;top:66%;text-align:center;font-size:clamp(17px,5vw,21px);line-height:1.35;font-weight:500;color:#5A1224;letter-spacing:.01em}
+.rodape{padding-top:22px!important}
+.rodape{text-align:center;font-size:11.5px;color:#6E1B2E;padding:6px 18px 36px;letter-spacing:.04em}
+.rodape a{color:#6E1B2E}
+@media (max-width:360px){.pasta span{font-size:11px}}
 </style>
 </head>
 <body>
 <main class="pagina">
-  <div class="topo"><div>Vídeos · Social media · Sites</div><a href="https://www.instagram.com/dane.mkt/">@dane.mkt</a></div>
+  <section class="cena" aria-label="Dane Alves — vídeos, social media e sites">
+    <header class="topo"><h1>Dane Alves</h1><p>Vídeos · Social media · Sites</p></header>
 
-  <section class="hero" aria-label="Dane Alves">
-    <div class="nome" aria-hidden="true">Dane<br>Alves</div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <symbol id="pasta" viewBox="0 0 100 78">
+        <path d="M6 10a6 6 0 0 1 6-6h24l8 8h44a6 6 0 0 1 6 6v6H6z" fill="var(--pasta-aba)"/>
+        <rect x="2" y="18" width="96" height="58" rx="7" fill="var(--pasta)"/>
+        <rect x="2" y="18" width="96" height="6" rx="3" fill="var(--pasta-luz)" opacity=".7"/>
+      </symbol></defs></svg>
+
+    <a class="pasta p1" href="https://danealves.com/#portfolio"><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Vídeos e Reels</span></a>
+    <a class="pasta p2" href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Tenho%20um%20sal%C3%A3o%20e%20quero%20saber%20sobre%20v%C3%ADdeos%20e%20social%20media."><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Para salões</span></a>
+    <a class="pasta p3" href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Sou%20corretor(a)%20e%20quero%20v%C3%ADdeos%20dos%20meus%20im%C3%B3veis."><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Para imobiliárias</span></a>
+    <a class="pasta p4" href="https://danealves.com/"><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Sites que eu criei</span></a>
+    <a class="pasta p5" href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Quero%20saber%20sobre%20gest%C3%A3o%20de%20social%20media."><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Social media</span></a>
+    <a class="pasta p6" href="https://www.instagram.com/dane.mkt/"><svg viewBox="0 0 100 78"><use href="#pasta"/></svg><span>Instagram</span></a>
+
+    <p class="lema">Você atende,<br>eu cuido do seu Instagram.</p>
+
+    <a class="notif" href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20um%20or%C3%A7amento.">
+      <span class="app"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></span>
+      <div><small><span>WhatsApp</span><span>agora</span></small><b>Nova mensagem</b><em>“O que você faz? Quero um orçamento”</em></div>
+    </a>
   </section>
 
-  <p class="frase">Você atende, eu cuido do seu Instagram.</p>
-
-  <nav class="links">
-    <a class="destaque" href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20um%20or%C3%A7amento.">
-      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
-      <div><b>Quero um orçamento</b><span>Fale comigo no WhatsApp</span></div><i></i></a>
-
-    <a href="https://danealves.com/#portfolio">
-      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4-2.5z"/></svg>
-      <div><b>Vídeos e Reels</b><span>Antes e depois de edições reais</span></div><i></i></a>
-
-    <a href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Tenho%20um%20sal%C3%A3o%20e%20quero%20saber%20sobre%20v%C3%ADdeos%20e%20social%20media.">
-      <svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5 20 16M8 15.5 20 8"/></svg>
-      <div><b>Para salões de beleza</b><span>Roteiro, edição e postagem</span></div><i></i></a>
-
-    <a href="https://wa.me/5511939236550?text=Ol%C3%A1%2C%20Dane!%20Sou%20corretor(a)%20e%20quero%20v%C3%ADdeos%20dos%20meus%20im%C3%B3veis.">
-      <svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>
-      <div><b>Para imobiliárias</b><span>Vídeo de imóvel com cara de cinema</span></div><i></i></a>
-
-    <a href="https://danealves.com/">
-      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-      <div><b>Sites que eu criei</b><span>Salão, imobiliária, loja e editora</span></div><i></i></a>
-
-    <a href="https://www.instagram.com/dane.mkt/">
-      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
-      <div><b>Instagram</b><span>Dicas e bastidores</span></div><i></i></a>
-  </nav>
-
-  <p class="rodape">Danielle Alves · marketing digital</p>
+  <p class="rodape">Danielle Alves · marketing digital · <a href="https://www.instagram.com/dane.mkt/">@dane.mkt</a></p>
 </main>
 </body>
 </html>
