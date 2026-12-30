@@ -1,19 +1,5 @@
 [
  {
-  "id": "story-obrigada",
-  "data": "2026-12-31",
-  "titulo": "Obrigada por esse ano",
-  "tipo": "Story · 10 s",
-  "nota": "Sticker: caixinha de perguntas logo acima do texto de baixo — \"começo 2027 querendo...\". Sai mudo: a música entra no app.",
-  "status": "aprovacao",
-  "canal": "stories",
-  "telas": [
-   "img/story-obrigada-1.mp4"
-  ],
-  "v": 1798638037,
-  "legenda": ""
- },
- {
   "id": "monique-ano-novo",
   "data": "2026-12-31",
   "titulo": "Feliz ano novo",
@@ -28,15 +14,15 @@
   "canal": "feed"
  },
  {
-  "id": "story-agenda",
-  "data": "2027-01-02",
-  "titulo": "A agenda de janeiro já está aberta",
+  "id": "story-obrigada",
+  "data": "2026-12-31",
+  "titulo": "Obrigada por esse ano",
   "tipo": "Story · 10 s",
-  "nota": "Sticker: link do agendamento, logo acima do texto de baixo. Sai mudo: a música entra no app.",
+  "nota": "Sticker: caixinha de perguntas logo acima do texto de baixo — \"começo 2027 querendo...\". Sai mudo: a música entra no app.",
   "status": "aprovacao",
   "canal": "stories",
   "telas": [
-   "img/story-agenda-1.mp4"
+   "img/story-obrigada-1.mp4"
   ],
   "v": 1798638037,
   "legenda": ""
@@ -58,6 +44,20 @@
   "legenda": "A casa é sua.\n\nAqui tem mega hair, cor e unha no mesmo lugar. E a mecha larga, aposta de cor do verão, ilumina o castanho sem clarear o cabelo todo.\n\nAgende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #salaotijuca #mechas #cabelotijuca #unhastijuca #tijuca #riodejaneiro",
   "v": 1798634360,
   "canal": "feed"
+ },
+ {
+  "id": "story-agenda",
+  "data": "2027-01-02",
+  "titulo": "A agenda de janeiro já está aberta",
+  "tipo": "Story · 10 s",
+  "nota": "Sticker: link do agendamento, logo acima do texto de baixo. Sai mudo: a música entra no app.",
+  "status": "aprovacao",
+  "canal": "stories",
+  "telas": [
+   "img/story-agenda-1.mp4"
+  ],
+  "v": 1798638037,
+  "legenda": ""
  },
  {
   "id": "monique-mhr-quantidade",
@@ -118,5 +118,23 @@
   "legenda": "Mega hair bem feito começa muito antes da cadeira.\n\nO cabelo chega escolhido fio por fio, é lavado, seco e conferido antes de encostar em você. Depois vem a parte que ninguém vê: a divisão milimétrica, a mecha fina na linha certa e a mão que muda conforme a técnica — fita, anel ou costura.\n\nÉ esse cuidado que faz o cabelo ficar natural e durar.\n\nMonique Coutinho Beauty · Rua Mariz e Barros, 448, loja B — Tijuca\nAgende pelo link da bio.\n\n#megahair #megahairrj #alongamentodecabelo #megahairtijuca #cabeleireirarj #megahairfita #nanolink #megahaircostura #tijuca #salaodebelezarj",
   "v": 1798634173,
   "canal": "feed"
+ },
+ {
+  "id": "monique-quem-e",
+  "data": "2027-01-12",
+  "titulo": "Quem está por trás do seu cabelo",
+  "tipo": "Carrossel · 5 telas",
+  "nota": "Primeiro post sobre a Monique: o ensaio dela, a equipe e a casa. Existe uma versão com a FOTO DA FAMÍLIA dela, que não subi aqui porque a página é pública e aparece a filha — se a Monique autorizar, a tela 3 vira a foto da família.",
+  "status": "aprovacao",
+  "canal": "feed",
+  "telas": [
+   "img/monique-quem-e-1.jpg",
+   "img/monique-quem-e-2.jpg",
+   "img/monique-quem-e-3.jpg",
+   "img/monique-quem-e-4.jpg",
+   "img/monique-quem-e-5.jpg"
+  ],
+  "v": 1798639822,
+  "legenda": "Quem está por trás do seu cabelo.\n\nA Monique é quem escolhe o cabelo que entra aqui — fio por fio, antes de chegar em você. É ela quem avalia a sua espessura, define a técnica e decide a quantidade certa. Nada aqui sai de catálogo.\n\nFora do salão ela é mãe e é esposa, e é esse mesmo cuidado que ela traz pra dentro. E não faz nada sozinha: a casa é uma equipe de mulheres que cuida de cabelo, mão e pé no mesmo lugar.\n\nA casa é sua também. Venha conhecer quem cuida de você — agende pelo WhatsApp, link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#moniquecoutinhobeauty #megahairtijuca #salaotijuca #megahairrj #tijuca #riodejaneiro #mulheresempreendedoras"
  }
 ]
