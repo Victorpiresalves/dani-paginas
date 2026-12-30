@@ -39,7 +39,8 @@
   .trilho{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;
           margin:0;padding:0 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
   .trilho li{flex:0 0 100%;min-width:0;scroll-snap-align:center;}
-  .trilho img{width:100%;height:auto;display:block;border-radius:8px;background:var(--marfim);}
+  .trilho img,.trilho video{width:100%;height:auto;display:block;border-radius:8px;background:var(--marfim);}
+  .trilho video{aspect-ratio:9/16;object-fit:cover;}
   .trilho::-webkit-scrollbar{height:5px;}
   .trilho::-webkit-scrollbar-thumb{background:var(--mel-claro);border-radius:3px;}
   .setas{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:4px;}
@@ -73,8 +74,14 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 function cartao(p, i) {
   const d = new Date(p.data + 'T12:00:00');
-  const telas = p.telas.map((a, k) =>
-    `<li><img src="${esc(a)}" alt="Tela ${k + 1}" loading="lazy"></li>`).join('');
+  const telas = p.telas.map((a, k) => {
+    if (/\.(mp4|webm|mov)$/i.test(a)) {
+      const poster = a.replace(/\.[^.]+$/, '-capa.jpg');
+      return `<li><video src="${esc(a)}" poster="${esc(poster)}" controls playsinline preload="none"
+        ${p.mudo === false ? '' : 'muted'}></video></li>`;
+    }
+    return `<li><img src="${esc(a)}" alt="Tela ${k + 1}" loading="lazy"></li>`;
+  }).join('');
   const setas = p.telas.length > 1 ? `
       <div class="setas">
         <button class="seta" data-t="t${i}" data-d="-1" aria-label="Anterior">&lsaquo;</button>
