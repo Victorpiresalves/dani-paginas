@@ -74,13 +74,15 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 function cartao(p, i) {
   const d = new Date(p.data + 'T12:00:00');
+  // o arquivo em img/ tem nome fixo (id do post): sem o ?v= o navegador segura a arte antiga
+  const ver = p.v ? '?v=' + p.v : '';
   const telas = p.telas.map((a, k) => {
     if (/\.(mp4|webm|mov)$/i.test(a)) {
       const poster = a.replace(/\.[^.]+$/, '-capa.jpg');
-      return `<li><video src="${esc(a)}" poster="${esc(poster)}" controls playsinline preload="none"
+      return `<li><video src="${esc(a + ver)}" poster="${esc(poster + ver)}" controls playsinline preload="none"
         ${p.mudo === false ? '' : 'muted'}></video></li>`;
     }
-    return `<li><img src="${esc(a)}" alt="Tela ${k + 1}" loading="lazy"></li>`;
+    return `<li><img src="${esc(a + ver)}" alt="Tela ${k + 1}" loading="lazy"></li>`;
   }).join('');
   const setas = p.telas.length > 1 ? `
       <div class="setas">
