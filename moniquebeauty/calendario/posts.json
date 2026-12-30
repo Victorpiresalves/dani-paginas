@@ -1,54 +1,70 @@
 [
  {
+  "id": "monique-ano-novo",
   "data": "2026-12-31",
   "titulo": "Feliz ano novo",
   "tipo": "Reels · 29 s",
   "nota": "O ano pelas pessoas: cliente rindo, cliente de primeira vez, cliente de sempre e a equipe de hoje, na casa nova. Fecha abençoando 2027. Sai mudo — a música é o áudio da referência, aplicado no app.",
   "status": "aprovacao",
   "telas": [
-   "img/2026-12-31-1.mp4"
+   "img/monique-ano-novo-1.mp4"
   ],
   "legenda": "Obrigada por 2026.\n\nFoi um ano de conversa, de risada e de cabelo novo. Teve quem chegou pela primeira vez e quem nunca deixou de vir — e uma equipe que cuidou de cada detalhe pra que cada uma saísse daqui se sentindo bem.\n\nQue 2027 chegue com saúde, paz e luz pra sua casa. Feliz ano novo.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#feliz2027 #anonovo #salaotijuca #megahairtijuca #tijuca #riodejaneiro #gratidao"
  },
  {
+  "id": "monique-a-casa",
   "data": "2027-01-02",
   "titulo": "A casa é sua",
   "tipo": "Carrossel · 5 telas",
   "nota": "Pra quem cai no perfil começando o ano: o que a casa faz, uma tela por serviço.",
   "status": "aprovacao",
   "telas": [
-   "img/2027-01-02-1.jpg",
-   "img/2027-01-02-2.jpg",
-   "img/2027-01-02-3.jpg",
-   "img/2027-01-02-4.jpg",
-   "img/2027-01-02-5.jpg"
+   "img/monique-a-casa-1.jpg",
+   "img/monique-a-casa-2.jpg",
+   "img/monique-a-casa-3.jpg",
+   "img/monique-a-casa-4.jpg",
+   "img/monique-a-casa-5.jpg"
   ],
   "legenda": "A casa é sua.\n\nAqui tem mega hair, cor e unha no mesmo lugar. E a mecha larga, aposta de cor do verão, ilumina o castanho sem clarear o cabelo todo.\n\nAgende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #salaotijuca #mechas #cabelotijuca #unhastijuca #tijuca #riodejaneiro"
  },
  {
+  "id": "monique-oleo",
   "data": "2027-01-05",
   "titulo": "Óleo não é tratamento",
   "tipo": "Arte única",
   "nota": "Óleo capilar é o produto de cabelo mais vendido do país. O post pega essa compra que a cliente já fez e mostra o limite dela.",
   "status": "aprovacao",
   "telas": [
-   "img/2027-01-05-1.jpg"
+   "img/monique-oleo-1.jpg"
   ],
   "legenda": "Óleo capilar é o produto de cabelo mais vendido do país — e é bom. Só que ele faz uma coisa só: sela a ponta e dá brilho por cima.\n\nO que o fio perdeu (massa, proteína, água) não volta por fora do fio. Isso é hidratação e reconstrução, feitas no salão, com o produto entrando onde o óleo não entra.\n\nSe o seu cabelo brilha no primeiro dia e volta a ficar áspero no segundo, é esse o motivo. Agende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#hidratacaocapilar #reconstrucaocapilar #oleocapilar #cuidadoscomoscabelos #salaotijuca #tijuca #riodejaneiro"
  },
  {
+  "id": "monique-tecnicas",
   "data": "2027-01-07",
   "titulo": "Qual mega hair é o seu?",
   "tipo": "Carrossel · 5 telas",
   "nota": "A dúvida de quem procura não é tendência, é qual técnica. As três que a casa faz, e o que muda em cada uma.",
   "status": "aprovacao",
   "telas": [
-   "img/2027-01-07-1.jpg",
-   "img/2027-01-07-2.jpg",
-   "img/2027-01-07-3.jpg",
-   "img/2027-01-07-4.jpg",
-   "img/2027-01-07-5.jpg"
+   "img/monique-tecnicas-1.jpg",
+   "img/monique-tecnicas-2.jpg",
+   "img/monique-tecnicas-3.jpg",
+   "img/monique-tecnicas-4.jpg",
+   "img/monique-tecnicas-5.jpg"
   ],
   "legenda": "Qual mega hair é o seu?\n\nFITA ADESIVA: a mecha é plana e fica rente ao couro, discreta e sem volume na raiz. É a mais usada em cabelo fino.\n\nNANO LINK: o fio entra num anel, sem cola e sem calor. Dá pra reposicionar conforme o cabelo cresce.\n\nQUERATINA PONTO A PONTO: mecha por mecha, a mais firme das três. Boa pra quem prende o cabelo o tempo todo.\n\nA escolha depende da espessura do seu fio e da sua rotina — e isso a gente vê no cabelo, não por foto. Agende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #megahairfitaadesiva #nanolink #megahairrj #salaotijuca #tijuca #riodejaneiro"
+ },
+ {
+  "id": "reel-mhr-autoridade",
+  "data": "2027-01-09",
+  "titulo": "O que ninguém vê no mega hair",
+  "tipo": "Reels · 25 s",
+  "nota": "Autoridade por demonstração: o cabelo chega na caixa da marca, é preparado, e a aplicação aparece em close nas três técnicas — fita, anel e costura. Nenhum número de aluna, nenhuma promessa. Sai mudo: música no app.",
+  "status": "aprovacao",
+  "telas": [
+   "img/reel-mhr-autoridade-1.mp4"
+  ],
+  "legenda": "Mega hair bem feito começa muito antes da cadeira.\n\nO cabelo chega escolhido fio por fio, é lavado, seco e conferido antes de encostar em você. Depois vem a parte que ninguém vê: a divisão milimétrica, a mecha fina na linha certa e a mão que muda conforme a técnica — fita, anel ou costura.\n\nÉ esse cuidado que faz o cabelo ficar natural e durar.\n\nMonique Coutinho Beauty · Rua Mariz e Barros, 448, loja B — Tijuca\nAgende pelo link da bio.\n\n#megahair #megahairrj #alongamentodecabelo #megahairtijuca #cabeleireirarj #megahairfita #nanolink #megahaircostura #tijuca #salaodebelezarj"
  }
 ]
