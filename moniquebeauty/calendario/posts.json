@@ -28,24 +28,6 @@
   "legenda": ""
  },
  {
-  "id": "monique-a-casa",
-  "data": "2027-01-02",
-  "titulo": "A casa é sua",
-  "tipo": "Carrossel · 5 telas",
-  "nota": "",
-  "status": "aprovacao",
-  "telas": [
-   "img/monique-a-casa-1.jpg",
-   "img/monique-a-casa-2.jpg",
-   "img/monique-a-casa-3.jpg",
-   "img/monique-a-casa-4.jpg",
-   "img/monique-a-casa-5.jpg"
-  ],
-  "legenda": "A casa é sua.\n\nAqui tem mega hair, cor e unha no mesmo lugar. E a mecha larga, aposta de cor do verão, ilumina o castanho sem clarear o cabelo todo.\n\nAgende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #salaotijuca #mechas #cabelotijuca #unhastijuca #tijuca #riodejaneiro",
-  "v": 1798634360,
-  "canal": "feed"
- },
- {
   "id": "story-agenda",
   "data": "2027-01-02",
   "titulo": "A agenda de janeiro já está aberta",
@@ -60,17 +42,21 @@
   "legenda": ""
  },
  {
-  "id": "monique-mhr-quantidade",
-  "data": "2027-01-05",
-  "titulo": "A quantidade certa não sai do catálogo",
-  "tipo": "Arte única",
+  "id": "monique-a-casa",
+  "data": "2027-01-02",
+  "titulo": "A casa é sua",
+  "tipo": "Carrossel · 5 telas",
   "nota": "",
   "status": "aprovacao",
   "telas": [
-   "img/monique-mhr-quantidade-1.jpg"
+   "img/monique-a-casa-1.jpg",
+   "img/monique-a-casa-2.jpg",
+   "img/monique-a-casa-3.jpg",
+   "img/monique-a-casa-4.jpg",
+   "img/monique-a-casa-5.jpg"
   ],
-  "legenda": "A quantidade certa não sai do catálogo — sai da espessura do seu fio.\n\nDuas pessoas com o mesmo comprimento podem precisar de gramaturas diferentes.\nFio fino pede menos peso e mais pontos de apoio; fio grosso pede volume para não marcar a\ndiferença. É por isso que aqui a avaliação vem antes do orçamento: a gente mede o seu cabelo,\nnão o catálogo.\n\nMega hair feito com cabelo escolhido fio por fio.\nToque no link da bio para agendar sua avaliação.\n\nMariz e Barros, 448 loja B — Tijuca\n\n#megahair #megahairrj #megahairtijuca #alongamentocapilar #cabelohumano #tijuca",
-  "v": 1798633829,
+  "legenda": "A casa é sua.\n\nAqui tem mega hair, cor e unha no mesmo lugar. E a mecha larga, aposta de cor do verão, ilumina o castanho sem clarear o cabelo todo.\n\nAgende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #salaotijuca #mechas #cabelotijuca #unhastijuca #tijuca #riodejaneiro",
+  "v": 1798640485,
   "canal": "feed"
  },
  {
@@ -88,6 +74,20 @@
   "legenda": ""
  },
  {
+  "id": "monique-mhr-quantidade",
+  "data": "2027-01-05",
+  "titulo": "A quantidade certa não sai do catálogo",
+  "tipo": "Arte única",
+  "nota": "",
+  "status": "aprovacao",
+  "telas": [
+   "img/monique-mhr-quantidade-1.jpg"
+  ],
+  "legenda": "A quantidade certa não sai do catálogo — sai da espessura do seu fio.\n\nDuas pessoas com o mesmo comprimento podem precisar de gramaturas diferentes.\nFio fino pede menos peso e mais pontos de apoio; fio grosso pede volume para não marcar a\ndiferença. É por isso que aqui a avaliação vem antes do orçamento: a gente mede o seu cabelo,\nnão o catálogo.\n\nMega hair feito com cabelo escolhido fio por fio.\nToque no link da bio para agendar sua avaliação.\n\nMariz e Barros, 448 loja B — Tijuca\n\n#megahair #megahairrj #megahairtijuca #alongamentocapilar #cabelohumano #tijuca",
+  "v": 1798640485,
+  "canal": "feed"
+ },
+ {
   "id": "monique-tecnicas",
   "data": "2027-01-07",
   "titulo": "Qual mega hair é o seu?",
@@ -102,7 +102,7 @@
    "img/monique-tecnicas-5.jpg"
   ],
   "legenda": "Qual mega hair é o seu?\n\nFITA ADESIVA: a tira é colada rente à risca, sem cola quente e sem calor no fio. Fica plana, não faz volume na raiz e some no cabelo.\n\nENTRELACE COSTURADO: a tela é costurada numa trança fina, sem cola e sem calor no fio. Segura bem em cabelo mais cheio.\n\nE antes de qualquer técnica vem o cabelo: escolhido fio a fio, conferido e preparado aqui dentro. É isso que faz o mega hair parecer seu.\n\nA escolha depende da espessura do seu fio e da sua rotina — e isso a gente vê no cabelo, não por foto. Agende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #megahairfitaadesiva #entrelace #megahairrj #salaotijuca #tijuca #riodejaneiro",
-  "v": 1798637213,
+  "v": 1798640486,
   "canal": "feed"
  },
  {
@@ -124,7 +124,7 @@
   "data": "2027-01-12",
   "titulo": "Quem está por trás do seu cabelo",
   "tipo": "Carrossel · 5 telas",
-  "nota": "Primeiro post sobre a Monique: o ensaio dela, a equipe e a casa. Existe uma versão com a FOTO DA FAMÍLIA dela, que não subi aqui porque a página é pública e aparece a filha — se a Monique autorizar, a tela 3 vira a foto da família.",
+  "nota": "",
   "status": "aprovacao",
   "canal": "feed",
   "telas": [
@@ -134,7 +134,7 @@
    "img/monique-quem-e-4.jpg",
    "img/monique-quem-e-5.jpg"
   ],
-  "v": 1798639822,
+  "v": 1798640486,
   "legenda": "Quem está por trás do seu cabelo.\n\nA Monique é quem escolhe o cabelo que entra aqui — fio por fio, antes de chegar em você. É ela quem avalia a sua espessura, define a técnica e decide a quantidade certa. Nada aqui sai de catálogo.\n\nFora do salão ela é mãe e é esposa, e é esse mesmo cuidado que ela traz pra dentro. E não faz nada sozinha: a casa é uma equipe de mulheres que cuida de cabelo, mão e pé no mesmo lugar.\n\nA casa é sua também. Venha conhecer quem cuida de você — agende pelo WhatsApp, link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#moniquecoutinhobeauty #megahairtijuca #salaotijuca #megahairrj #tijuca #riodejaneiro #mulheresempreendedoras"
  }
 ]
