@@ -57,6 +57,12 @@
   .copiar:hover{background:var(--mel);}
   .rodape{text-align:center;padding:26px 16px 54px;font-size:12px;color:var(--mel-claro);letter-spacing:.08em;}
   .vazio{text-align:center;padding:50px 0;color:var(--mel-claro);}
+  .abas{display:flex;justify-content:center;gap:8px;padding:18px 16px 0;}
+  .aba{appearance:none;border:1px solid var(--mel-claro);background:#fff;color:var(--mel);
+       font:inherit;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+       padding:9px 22px;border-radius:999px;cursor:pointer;}
+  .aba:hover{border-color:var(--mel);color:var(--cafe);}
+  .aba[aria-selected="true"]{background:var(--cafe);border-color:var(--cafe);color:#fff;}
 </style>
 </head>
 <body>
@@ -65,6 +71,10 @@
   <h1>Calendário de conteúdo</h1>
   <p>Monique Coutinho Beauty · publicações do Instagram</p>
 </header>
+<nav class="abas" id="abas" role="tablist" hidden>
+  <button class="aba" role="tab" data-canal="feed" aria-selected="true">Feed</button>
+  <button class="aba" role="tab" data-canal="stories" aria-selected="false">Stories</button>
+</nav>
 <main id="lista"><p class="vazio">Carregando…</p></main>
 <p class="rodape">Dane Alves · social media</p>
 <script>
@@ -99,15 +109,18 @@ function cartao(p, i) {
     <p class="tipo">${esc(p.tipo)}</p>
     ${p.nota ? `<p class="nota">${esc(p.nota)}</p>` : ''}
     <ul class="trilho" id="t${i}">${telas}</ul>${setas}
-    <details><summary>Legenda do post</summary>
+    ${p.legenda ? `<details><summary>Legenda do post</summary>
       <pre id="l${i}">${esc(p.legenda)}</pre>
       <button class="copiar" data-l="l${i}">Copiar legenda</button>
-    </details>
+    </details>` : ''}
   </article>`;
 }
 
-fetch('posts.json?v=' + Date.now()).then(r => r.json()).then(posts => {
-  posts.sort((a, b) => a.data.localeCompare(b.data));
+let TODOS = [];
+
+// feed e stories são duas filas nas MESMAS datas; a aba escolhe qual está na tela
+function desenhar(canal) {
+  const posts = TODOS.filter(p => (p.canal || 'feed') === canal);
   let html = '', mes = '';
   posts.forEach((p, i) => {
     const d = new Date(p.data + 'T12:00:00');
@@ -115,8 +128,26 @@ fetch('posts.json?v=' + Date.now()).then(r => r.json()).then(posts => {
     if (m !== mes) { html += `<p class="mes">${m}</p>`; mes = m; }
     html += cartao(p, i);
   });
-  document.getElementById('lista').innerHTML = html || '<p class="vazio">Nada programado ainda.</p>';
+  document.getElementById('lista').innerHTML = html ||
+    `<p class="vazio">Nada programado em ${canal === 'stories' ? 'stories' : 'feed'} ainda.</p>`;
+  document.querySelectorAll('.aba').forEach(b => {
+    b.setAttribute('aria-selected', String(b.dataset.canal === canal));
+  });
+  try { history.replaceState(null, '', canal === 'feed' ? location.pathname : '?c=stories'); } catch (e) {}
   ligar();
+}
+
+fetch('posts.json?v=' + Date.now()).then(r => r.json()).then(posts => {
+  posts.sort((a, b) => a.data.localeCompare(b.data));
+  TODOS = posts;
+  const temStories = posts.some(p => p.canal === 'stories');
+  if (temStories) document.getElementById('abas').hidden = false;
+  document.querySelectorAll('.aba').forEach(b => {
+    b.addEventListener('click', () => desenhar(b.dataset.canal));
+  });
+  const inicial = new URLSearchParams(location.search).get('c') === 'stories' && temStories
+    ? 'stories' : 'feed';
+  desenhar(inicial);
 }).catch(() => {
   document.getElementById('lista').innerHTML = '<p class="vazio">Não consegui carregar a agenda. Tente recarregar a página.</p>';
 });

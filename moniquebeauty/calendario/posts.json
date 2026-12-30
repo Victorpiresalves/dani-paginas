@@ -1,5 +1,19 @@
 [
  {
+  "id": "story-obrigada",
+  "data": "2026-12-31",
+  "titulo": "Obrigada por esse ano",
+  "tipo": "Story · 10 s",
+  "nota": "Sticker: caixinha de perguntas logo acima do texto de baixo — \"começo 2027 querendo...\". Sai mudo: a música entra no app.",
+  "status": "aprovacao",
+  "canal": "stories",
+  "telas": [
+   "img/story-obrigada-1.mp4"
+  ],
+  "v": 1798638037,
+  "legenda": ""
+ },
+ {
   "id": "monique-ano-novo",
   "data": "2026-12-31",
   "titulo": "Feliz ano novo",
@@ -10,7 +24,22 @@
    "img/monique-ano-novo-1.mp4"
   ],
   "legenda": "Obrigada por 2026.\n\nFoi um ano de conversa, de risada e de cabelo novo. Teve quem chegou pela primeira vez e quem nunca deixou de vir — e uma equipe que cuidou de cada detalhe pra que cada uma saísse daqui se sentindo bem.\n\nQue 2027 chegue com saúde, paz e luz pra sua casa. Feliz ano novo.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#feliz2027 #anonovo #salaotijuca #megahairtijuca #tijuca #riodejaneiro #gratidao",
-  "v": 1798601669
+  "v": 1798601669,
+  "canal": "feed"
+ },
+ {
+  "id": "story-agenda",
+  "data": "2027-01-02",
+  "titulo": "A agenda de janeiro já está aberta",
+  "tipo": "Story · 10 s",
+  "nota": "Sticker: link do agendamento, logo acima do texto de baixo. Sai mudo: a música entra no app.",
+  "status": "aprovacao",
+  "canal": "stories",
+  "telas": [
+   "img/story-agenda-1.mp4"
+  ],
+  "v": 1798638037,
+  "legenda": ""
  },
  {
   "id": "monique-a-casa",
@@ -27,7 +56,8 @@
    "img/monique-a-casa-5.jpg"
   ],
   "legenda": "A casa é sua.\n\nAqui tem mega hair, cor e unha no mesmo lugar. E a mecha larga, aposta de cor do verão, ilumina o castanho sem clarear o cabelo todo.\n\nAgende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #salaotijuca #mechas #cabelotijuca #unhastijuca #tijuca #riodejaneiro",
-  "v": 1798634360
+  "v": 1798634360,
+  "canal": "feed"
  },
  {
   "id": "monique-mhr-quantidade",
@@ -40,7 +70,22 @@
    "img/monique-mhr-quantidade-1.jpg"
   ],
   "legenda": "A quantidade certa não sai do catálogo — sai da espessura do seu fio.\n\nDuas pessoas com o mesmo comprimento podem precisar de gramaturas diferentes.\nFio fino pede menos peso e mais pontos de apoio; fio grosso pede volume para não marcar a\ndiferença. É por isso que aqui a avaliação vem antes do orçamento: a gente mede o seu cabelo,\nnão o catálogo.\n\nMega hair feito com cabelo escolhido fio por fio.\nToque no link da bio para agendar sua avaliação.\n\nMariz e Barros, 448 loja B — Tijuca\n\n#megahair #megahairrj #megahairtijuca #alongamentocapilar #cabelohumano #tijuca",
-  "v": 1798633829
+  "v": 1798633829,
+  "canal": "feed"
+ },
+ {
+  "id": "story-volta-dia-6",
+  "data": "2027-01-05",
+  "titulo": "A casa abre dia 6",
+  "tipo": "Story · 10 s",
+  "nota": "Sticker: contagem regressiva marcada para 6 de janeiro, com o link embaixo. Sai mudo: a música entra no app.",
+  "status": "aprovacao",
+  "canal": "stories",
+  "telas": [
+   "img/story-volta-dia-6-1.mp4"
+  ],
+  "v": 1798638037,
+  "legenda": ""
  },
  {
   "id": "monique-tecnicas",
@@ -57,7 +102,8 @@
    "img/monique-tecnicas-5.jpg"
   ],
   "legenda": "Qual mega hair é o seu?\n\nFITA ADESIVA: a tira é colada rente à risca, sem cola quente e sem calor no fio. Fica plana, não faz volume na raiz e some no cabelo.\n\nENTRELACE COSTURADO: a tela é costurada numa trança fina, sem cola e sem calor no fio. Segura bem em cabelo mais cheio.\n\nE antes de qualquer técnica vem o cabelo: escolhido fio a fio, conferido e preparado aqui dentro. É isso que faz o mega hair parecer seu.\n\nA escolha depende da espessura do seu fio e da sua rotina — e isso a gente vê no cabelo, não por foto. Agende pelo WhatsApp: link na bio.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#megahair #megahairtijuca #megahairfitaadesiva #entrelace #megahairrj #salaotijuca #tijuca #riodejaneiro",
-  "v": 1798637213
+  "v": 1798637213,
+  "canal": "feed"
  },
  {
   "id": "reel-mhr-autoridade",
@@ -70,6 +116,7 @@
    "img/reel-mhr-autoridade-1.mp4"
   ],
   "legenda": "Mega hair bem feito começa muito antes da cadeira.\n\nO cabelo chega escolhido fio por fio, é lavado, seco e conferido antes de encostar em você. Depois vem a parte que ninguém vê: a divisão milimétrica, a mecha fina na linha certa e a mão que muda conforme a técnica — fita, anel ou costura.\n\nÉ esse cuidado que faz o cabelo ficar natural e durar.\n\nMonique Coutinho Beauty · Rua Mariz e Barros, 448, loja B — Tijuca\nAgende pelo link da bio.\n\n#megahair #megahairrj #alongamentodecabelo #megahairtijuca #cabeleireirarj #megahairfita #nanolink #megahaircostura #tijuca #salaodebelezarj",
-  "v": 1798634173
+  "v": 1798634173,
+  "canal": "feed"
  }
 ]
