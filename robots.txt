@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /moniquebeauty/calendario/
 
 Sitemap: https://danealves.com/sitemap.xml

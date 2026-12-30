@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendário de conteúdo · Monique Coutinho Beauty</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Agenda de publicações do Instagram do Monique Coutinho Beauty.">
+<meta name="theme-color" content="#685049">
+<link rel="icon" type="image/png" href="../logo-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,600&display=swap" rel="stylesheet">
+<style>
+  :root{--cafe:#685049;--marfim:#EDE2DD;--mel:#A38678;--mel-claro:#C8B0A4;--papel:#FBF7F5;
+        --f-body:"Poppins",sans-serif;--f-display:"Julius Sans One",serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--papel);color:var(--cafe);font-family:var(--f-body);
+       font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  .topo{background:var(--marfim);padding:38px 20px 30px;text-align:center;}
+  .topo img{width:44px;height:auto;opacity:.9;margin-bottom:14px;}
+  .topo h1{font-family:var(--f-display);font-size:22px;letter-spacing:.12em;
+           text-transform:uppercase;margin:0 0 6px;font-weight:400;}
+  .topo p{margin:0;font-size:13px;color:var(--mel);letter-spacing:.03em;}
+  main{max-width:640px;margin:0 auto;padding:10px 16px 40px;}
+  .mes{font-family:var(--f-display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;
+       color:var(--mel);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--marfim);}
+  .post{padding:26px 0 8px;border-bottom:1px solid var(--marfim);}
+  .post:last-child{border-bottom:0;}
+  .cab{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .data{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mel);font-weight:500;}
+  .selo{font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:999px;
+        border:1px solid var(--mel-claro);color:var(--mel);}
+  .selo.aprovado{background:var(--mel);border-color:var(--mel);color:#fff;}
+  .selo.publicado{background:var(--cafe);border-color:var(--cafe);color:#fff;}
+  .post h2{font-family:var(--f-display);font-size:21px;font-weight:400;margin:8px 0 2px;letter-spacing:.02em;}
+  .tipo{margin:0;font-size:12.5px;color:var(--mel-claro);}
+  .nota{margin:12px 0 16px;font-size:14.5px;}
+  .trilho{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;
+          margin:0;padding:0 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+  .trilho li{flex:0 0 100%;min-width:0;scroll-snap-align:center;}
+  .trilho img{width:100%;height:auto;display:block;border-radius:8px;background:var(--marfim);}
+  .trilho::-webkit-scrollbar{height:5px;}
+  .trilho::-webkit-scrollbar-thumb{background:var(--mel-claro);border-radius:3px;}
+  .setas{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:4px;}
+  .seta{width:36px;height:36px;border-radius:50%;border:1px solid var(--mel-claro);background:#fff;
+        color:var(--cafe);font-size:19px;line-height:1;cursor:pointer;font-family:var(--f-body);}
+  .seta:hover{background:var(--mel);border-color:var(--mel);color:#fff;}
+  .conta{font-size:12px;color:var(--mel-claro);min-width:50px;text-align:center;}
+  details{margin:16px 0 0;border:1px solid var(--marfim);border-radius:8px;background:#fff;}
+  summary{cursor:pointer;padding:12px 15px;font-size:13.5px;font-weight:500;color:var(--mel);}
+  details pre{margin:0;padding:0 15px;font-family:inherit;font-weight:300;font-size:14px;
+              white-space:pre-wrap;word-break:break-word;}
+  .copiar{margin:12px 15px 15px;padding:9px 16px;border:0;border-radius:6px;background:var(--cafe);
+          color:#fff;font:inherit;font-size:13.5px;letter-spacing:.04em;cursor:pointer;}
+  .copiar:hover{background:var(--mel);}
+  .rodape{text-align:center;padding:26px 16px 54px;font-size:12px;color:var(--mel-claro);letter-spacing:.08em;}
+  .vazio{text-align:center;padding:50px 0;color:var(--mel-claro);}
+</style>
+</head>
+<body>
+<header class="topo">
+  <img src="../logo-icone.png" alt="">
+  <h1>Calendário de conteúdo</h1>
+  <p>Monique Coutinho Beauty · publicações do Instagram</p>
+</header>
+<main id="lista"><p class="vazio">Carregando…</p></main>
+<p class="rodape">Dane Alves · social media</p>
+<script>
+const MES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const DIA = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function cartao(p, i) {
+  const d = new Date(p.data + 'T12:00:00');
+  const telas = p.telas.map((a, k) =>
+    `<li><img src="${esc(a)}" alt="Tela ${k + 1}" loading="lazy"></li>`).join('');
+  const setas = p.telas.length > 1 ? `
+      <div class="setas">
+        <button class="seta" data-t="t${i}" data-d="-1" aria-label="Anterior">&lsaquo;</button>
+        <span class="conta" id="c${i}">1 / ${p.telas.length}</span>
+        <button class="seta" data-t="t${i}" data-d="1" aria-label="Próxima">&rsaquo;</button>
+      </div>` : '';
+  const selo = p.status && p.status !== 'aprovacao'
+    ? `<span class="selo ${esc(p.status)}">${p.status === 'aprovado' ? 'aprovado' : 'publicado'}</span>`
+    : '<span class="selo">em aprovação</span>';
+  return `<article class="post">
+    <div class="cab"><span class="data">${DIA[d.getDay()]} · ${d.getDate()} de ${MES[d.getMonth()]}</span>${selo}</div>
+    <h2>${esc(p.titulo)}</h2>
+    <p class="tipo">${esc(p.tipo)}</p>
+    ${p.nota ? `<p class="nota">${esc(p.nota)}</p>` : ''}
+    <ul class="trilho" id="t${i}">${telas}</ul>${setas}
+    <details><summary>Legenda do post</summary>
+      <pre id="l${i}">${esc(p.legenda)}</pre>
+      <button class="copiar" data-l="l${i}">Copiar legenda</button>
+    </details>
+  </article>`;
+}
+
+fetch('posts.json?v=' + Date.now()).then(r => r.json()).then(posts => {
+  posts.sort((a, b) => a.data.localeCompare(b.data));
+  let html = '', mes = '';
+  posts.forEach((p, i) => {
+    const d = new Date(p.data + 'T12:00:00');
+    const m = MES[d.getMonth()] + ' de ' + d.getFullYear();
+    if (m !== mes) { html += `<p class="mes">${m}</p>`; mes = m; }
+    html += cartao(p, i);
+  });
+  document.getElementById('lista').innerHTML = html || '<p class="vazio">Nada programado ainda.</p>';
+  ligar();
+}).catch(() => {
+  document.getElementById('lista').innerHTML = '<p class="vazio">Não consegui carregar a agenda. Tente recarregar a página.</p>';
+});
+
+function ligar() {
+  document.querySelectorAll('.seta').forEach(b => b.addEventListener('click', () => {
+    const t = document.getElementById(b.dataset.t);
+    t.scrollBy({ left: Number(b.dataset.d) * t.clientWidth, behavior: 'smooth' });
+  }));
+  document.querySelectorAll('.trilho').forEach(t => {
+    const c = document.getElementById('c' + t.id.slice(1));
+    if (!c) return;
+    const n = t.children.length;
+    t.addEventListener('scroll', () => {
+      c.textContent = Math.min(Math.max(Math.round(t.scrollLeft / t.clientWidth) + 1, 1), n) + ' / ' + n;
+    });
+  });
+  document.querySelectorAll('.copiar').forEach(b => b.addEventListener('click', () => {
+    const txt = document.getElementById(b.dataset.l).textContent;
+    navigator.clipboard.writeText(txt).then(() => {
+      b.textContent = 'Copiado'; setTimeout(() => { b.textContent = 'Copiar legenda'; }, 1600);
+    }).catch(() => { b.textContent = 'Selecione o texto e copie'; });
+  }));
+}
+</script>
+</body>
+</html>
