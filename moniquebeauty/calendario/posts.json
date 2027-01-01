@@ -1,19 +1,5 @@
 [
  {
-  "id": "monique-ano-novo",
-  "data": "2026-12-31",
-  "titulo": "Feliz ano novo",
-  "tipo": "Reels · 29 s",
-  "nota": "O ano pelas pessoas: cliente rindo, cliente de primeira vez, cliente de sempre e a equipe de hoje, na casa nova. Fecha abençoando 2027. Sai mudo — a música é o áudio da referência, aplicado no app.",
-  "status": "aprovacao",
-  "telas": [
-   "img/monique-ano-novo-1.mp4"
-  ],
-  "legenda": "Obrigada por 2026.\n\nFoi um ano de conversa, de risada e de cabelo novo. Teve quem chegou pela primeira vez e quem nunca deixou de vir — e uma equipe que cuidou de cada detalhe pra que cada uma saísse daqui se sentindo bem.\n\nQue 2027 chegue com saúde, paz e luz pra sua casa. Feliz ano novo.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#feliz2027 #anonovo #salaotijuca #megahairtijuca #tijuca #riodejaneiro #gratidao",
-  "v": 1798601669,
-  "canal": "feed"
- },
- {
   "id": "story-obrigada",
   "data": "2026-12-31",
   "titulo": "Obrigada por esse ano",
@@ -28,17 +14,31 @@
   "legenda": ""
  },
  {
-  "id": "story-agenda",
+  "id": "monique-ano-novo",
+  "data": "2026-12-31",
+  "titulo": "Feliz ano novo",
+  "tipo": "Reels · 29 s",
+  "nota": "O ano pelas pessoas: cliente rindo, cliente de primeira vez, cliente de sempre e a equipe de hoje, na casa nova. Fecha abençoando 2027. Sai mudo — a música é o áudio da referência, aplicado no app.",
+  "status": "aprovacao",
+  "telas": [
+   "img/monique-ano-novo-1.mp4"
+  ],
+  "legenda": "Obrigada por 2026.\n\nFoi um ano de conversa, de risada e de cabelo novo. Teve quem chegou pela primeira vez e quem nunca deixou de vir — e uma equipe que cuidou de cada detalhe pra que cada uma saísse daqui se sentindo bem.\n\nQue 2027 chegue com saúde, paz e luz pra sua casa. Feliz ano novo.\n\nMonique Coutinho Beauty · Tijuca · Rua Mariz e Barros, 448, loja B\n\n#feliz2027 #anonovo #salaotijuca #megahairtijuca #tijuca #riodejaneiro #gratidao",
+  "v": 1798601669,
+  "canal": "feed"
+ },
+ {
+  "id": "story-ano-novo",
   "data": "2027-01-02",
-  "titulo": "A agenda de janeiro já está aberta",
+  "titulo": "Feliz ano novo",
   "tipo": "Story · 10 s",
-  "nota": "Sticker: link do agendamento, logo acima do texto de baixo. Sai mudo: a música entra no app.",
+  "nota": "1º story do dia. Sticker: emoji slider de coração. Mudo — a música vai no app.",
   "status": "aprovacao",
   "canal": "stories",
   "telas": [
-   "img/story-agenda-1.mp4"
+   "img/story-ano-novo-1.mp4"
   ],
-  "v": 1798638037,
+  "v": 1798833846,
   "legenda": ""
  },
  {
@@ -61,14 +61,28 @@
  },
  {
   "id": "story-volta-dia-6",
-  "data": "2027-01-05",
+  "data": "2027-01-02",
   "titulo": "A casa abre dia 6",
   "tipo": "Story · 10 s",
-  "nota": "Sticker: contagem regressiva marcada para 6 de janeiro, com o link embaixo. Sai mudo: a música entra no app.",
+  "nota": "Vai junto com o Feliz ano novo, como 2º story do dia. Sticker: contagem regressiva para 6 de janeiro + link.",
   "status": "aprovacao",
   "canal": "stories",
   "telas": [
    "img/story-volta-dia-6-1.mp4"
+  ],
+  "v": 1798833854,
+  "legenda": ""
+ },
+ {
+  "id": "story-agenda",
+  "data": "2027-01-05",
+  "titulo": "A agenda de janeiro já está aberta",
+  "tipo": "Story · 10 s",
+  "nota": "Sticker: link do agendamento, logo acima do texto de baixo. Sai mudo: a música entra no app.",
+  "status": "aprovacao",
+  "canal": "stories",
+  "telas": [
+   "img/story-agenda-1.mp4"
   ],
   "v": 1798638037,
   "legenda": ""
